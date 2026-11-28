@@ -10,11 +10,11 @@ repositories {
 }
 
 dependencies {
-    implementation("io.projectreactor", "reactor-core", "3.9.0")
-    implementation("io.projectreactor.addons", "reactor-pool", "1.3.0")
+    implementation("io.projectreactor:reactor-core:3.9.0")
+    implementation("io.projectreactor.addons:reactor-pool:1.3.0")
     testImplementation(platform("org.junit:junit-bom:5.14.5"))
-    testImplementation("org.junit.jupiter", "junit-jupiter-engine")
-    testRuntimeOnly("org.junit.platform", "junit-platform-launcher")
+    testImplementation("org.junit.jupiter:junit-jupiter-engine")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 java {
