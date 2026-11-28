@@ -17,7 +17,7 @@ dependencies {
     testRuntimeOnly("org.junit.platform", "junit-platform-launcher")
 }
 
-configure<JavaPluginConvention> {
+java {
     sourceCompatibility = JavaVersion.VERSION_1_8
 }
 
