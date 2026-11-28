@@ -12,13 +12,13 @@ repositories {
 dependencies {
     implementation("io.projectreactor:reactor-core:3.9.0")
     implementation("io.projectreactor.addons:reactor-pool:1.3.0")
-    testImplementation(platform("org.junit:junit-bom:5.14.5"))
+    testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter-engine")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_1_8
+    sourceCompatibility = JavaVersion.VERSION_17
 }
 
 tasks {
