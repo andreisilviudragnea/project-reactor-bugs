@@ -10,7 +10,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.projectreactor:reactor-core:3.9.0")
+    implementation("io.projectreactor:reactor-core:3.9.1")
     implementation("io.projectreactor.addons:reactor-pool:1.3.0")
     testImplementation(platform("org.junit:junit-bom:6.1.3"))
     testImplementation("org.junit.jupiter:junit-jupiter-engine")
